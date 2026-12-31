@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mar de Carneiros, casa de praia</title>
-<meta name="description" content="Casa com piscina na Praia dos Carneiros, Pernambuco. Consulte datas e valores pelo WhatsApp.">
+<title>Mar de Carneiros: casa de praia com piscina em Carneiros, PE</title>
+<meta name="description" content="Casa para temporada na Praia dos Carneiros, Pernambuco: piscina, 5 quartos com ar-condicionado, varanda com rede e área gourmet. Manda um oi no WhatsApp.">
 <meta name="theme-color" content="#fbf9ec">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Mar de Carneiros">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Mar de Carneiros, casa de praia">
 <meta property="og:description" content="Colecionando memórias à beira-mar. Consulte sua data pelo WhatsApp.">
@@ -14,6 +15,8 @@
 <meta property="og:image" content="https://mardecarneiros.com.br/assets/compartilhar.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igreja de São Benedito, na Praia dos Carneiros">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://mardecarneiros.com.br/">
 <link rel="icon" href="assets/icone.png">
 <link rel="apple-touch-icon" href="assets/icone.png">
@@ -53,10 +56,80 @@ h2{font-size:clamp(2.5rem,2.2rem + 1.4vw,3.25rem)}
 .fotos{display:grid;gap:30px;margin:clamp(20px,4svh,40px) 0 34px}
 .fotos img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
 figcaption{margin-top:12px;font-size:2rem}
-.mais{max-width:30rem;margin:0 auto 30px;font:400 1.0625rem/1.6 "Albert Sans",system-ui,sans-serif;text-wrap:balance}
+.insta{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;margin-top:18px;color:inherit;font:400 1.0625rem/1 "Albert Sans",system-ui,sans-serif;text-decoration:none}
+.insta:hover{text-decoration:underline;text-underline-offset:4px}
+.insta svg{width:24px;height:24px}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mais{max-width:32rem;margin:0 auto 30px;font:400 1.0625rem/1.6 "Albert Sans",system-ui,sans-serif;text-wrap:balance}
 @media (min-width:700px){.fotos{grid-template-columns:repeat(3,1fr);gap:24px}figcaption{font-size:clamp(1.6rem,2.6vw,2rem)}}
 @media (prefers-reduced-motion:reduce){.onda{animation:none}.zap{transition:none}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://mardecarneiros.com.br/#site",
+   "url": "https://mardecarneiros.com.br/",
+   "name": "Mar de Carneiros",
+   "inLanguage": "pt-BR"
+  },
+  {
+   "@type": "LodgingBusiness",
+   "@id": "https://mardecarneiros.com.br/#casa",
+   "name": "Mar de Carneiros",
+   "description": "Casa de praia para temporada na Praia dos Carneiros, Pernambuco, com piscina e 5 quartos com ar-condicionado.",
+   "url": "https://mardecarneiros.com.br/",
+   "logo": "https://mardecarneiros.com.br/assets/logo.webp",
+   "image": [
+    "https://mardecarneiros.com.br/assets/piscina.webp",
+    "https://mardecarneiros.com.br/assets/quarto.webp",
+    "https://mardecarneiros.com.br/assets/varanda.webp"
+   ],
+   "telephone": "+5581998074958",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Praia dos Carneiros",
+    "addressLocality": "Tamandaré",
+    "addressRegion": "PE",
+    "addressCountry": "BR"
+   },
+   "numberOfRooms": 5,
+   "amenityFeature": [
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Piscina",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Ar-condicionado",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Área gourmet",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Cozinha equipada",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Garagem para 2 veículos",
+     "value": true
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/mardecarneiros/"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <main>
@@ -68,7 +141,7 @@ figcaption{margin-top:12px;font-size:2rem}
 </div>
 <div class="mar">
   <!-- Foto: David Emrich, licença Unsplash: https://unsplash.com/photos/odII8BzuWU8 -->
-  <img src="assets/mar.webp" width="2000" height="1336" alt="Coqueiros, areia clara e mar calmo na Praia dos Carneiros">
+  <img src="assets/mar.webp" srcset="assets/mar-1200.webp 1200w, assets/mar.webp 2000w" sizes="100vw" fetchpriority="high" width="2000" height="1336" alt="Coqueiros, areia clara e mar calmo na Praia dos Carneiros">
   <svg class="onda espuma" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf9ec" d="M0 0V34Q100 62 200 34T400 34T600 34T800 34T1000 34T1200 34T1400 34T1600 34V0Z"/></svg>
   <svg class="onda" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf9ec" d="M0 0V30Q200 66 400 30T800 30T1200 30T1600 30V0Z"/></svg>
   <svg class="onda areia" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf9ec" d="M0 0V30Q200 66 400 30T800 30T1200 30T1600 30V0Z"/></svg>
@@ -77,12 +150,13 @@ figcaption{margin-top:12px;font-size:2rem}
 <section class="casa">
   <h2>conheça a casa</h2>
   <div class="fotos">
-    <figure><img src="assets/piscina.webp" width="720" height="900" loading="lazy" alt="Piscina com cascata, em frente à área gourmet coberta"><figcaption>piscina</figcaption></figure>
-    <figure><img src="assets/quarto.webp" width="394" height="540" loading="lazy" alt="Quarto com cama de casal e estante"><figcaption>5 quartos com ar, 2 suítes</figcaption></figure>
-    <figure><img src="assets/varanda.webp" width="720" height="900" loading="lazy" alt="Varanda com rede e mesa de madeira"><figcaption>varanda com rede</figcaption></figure>
+    <figure><img src="assets/piscina.webp" width="720" height="900" loading="lazy" alt="Piscina com cascata da casa Mar de Carneiros, em frente à área gourmet coberta"><figcaption>piscina</figcaption></figure>
+    <figure><img src="assets/quarto.webp" width="394" height="540" loading="lazy" alt="Quarto da casa com cama de casal e estante"><figcaption>5 quartos com ar, 2 suítes</figcaption></figure>
+    <figure><img src="assets/varanda.webp" width="720" height="900" loading="lazy" alt="Varanda da casa com rede e mesa de madeira"><figcaption>varanda com rede</figcaption></figure>
   </div>
-  <p class="mais">E ainda: área gourmet, sala de jantar e TV, cozinha equipada, 2 banheiros sociais e garagem para 2 veículos.</p>
+  <p class="mais">Casa para temporada na Praia dos Carneiros, Pernambuco. Tem ainda área gourmet, sala de jantar e TV, cozinha equipada, 2 banheiros sociais e garagem para 2 veículos.</p>
   <a class="zap" href="https://wa.me/5581998074958?text=Oi!%20Vi%20a%20casa%20Mar%20de%20Carneiros%20e%20quero%20saber%20mais%20%F0%9F%98%8A"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.5 15.07L2 22l5.06-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3 .9.92-2.93-.2-.3a8.13 8.13 0 1 1 6.71 3.64Zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.22-.08-.39-.12-.55.13-.16.24-.63.8-.77.96-.14.16-.28.18-.53.06a6.66 6.66 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.75-1.8c-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73 1.57.68 2.18.73 2.96.62.48-.07 1.45-.6 1.66-1.17.2-.57.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>Manda um oi</a>
+  <p><a class="insta" href="https://www.instagram.com/mardecarneiros/" rel="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>@mardecarneiros<span class="so-leitor"> no Instagram</span></a></p>
 </section>
 </main>
 </body>
