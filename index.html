@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mar de Carneiros: casa de praia com piscina em Carneiros, PE</title>
+<meta name="description" content="Casa com 5 quartos climatizados, piscina e área gourmet na Praia dos Carneiros, Pernambuco. Consulte datas e valores pelo WhatsApp.">
+<meta name="theme-color" content="#005c3f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mar de Carneiros, casa de praia">
+<meta property="og:description" content="5 quartos climatizados, piscina e área gourmet na Praia dos Carneiros. Consulte sua data pelo WhatsApp.">
+<meta property="og:url" content="https://diegocmaia.github.io/mardecarneiros/">
+<meta property="og:image" content="https://diegocmaia.github.io/mardecarneiros/assets/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://diegocmaia.github.io/mardecarneiros/">
+<link rel="icon" href="assets/icone.png">
+<link rel="apple-touch-icon" href="assets/icone.png">
+<link rel="preload" href="assets/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Young Serif";src:url(assets/young-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(assets/albert-sans.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(assets/albert-sans-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--mata:#005c3f;--mata-escura:#00422d;--zap:#25d366;--branco:#fff;--salvia:#e6eddb;--texto:#17352a;--gutter:20px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.55 "Albert Sans",system-ui,sans-serif;color:var(--texto);background:var(--branco)}
+img{display:block;width:100%;height:auto;object-fit:cover}
+p{text-wrap:pretty}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(1.75rem,1.4rem + 1.6vw,2.5rem);color:var(--mata)}
+a{color:inherit}
+:focus-visible{outline:3px solid #e0a13a;outline-offset:3px}
+
+.zap{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:58px;padding:.75rem 1.5rem;border:0;border-radius:999px;background:var(--zap);color:#05291a;font:700 1.125rem/1.2 "Albert Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.zap:hover{background:#3fe07c}
+.zap:active{transform:scale(.98)}
+.zap svg{width:26px;height:26px;flex:none}
+
+/* Abertura */
+.topo{display:flex;flex-direction:column;min-height:100svh;background:var(--mata);color:#fff}
+.foto{position:relative;flex:1 1 0;min-height:290px;overflow:hidden}
+.foto>img{position:absolute;inset:0;height:100%;object-position:42% 78%}
+.foto figcaption{position:absolute;right:10px;bottom:8px;padding:2px 8px;border-radius:4px;background:rgb(0 45 31/.72);font-size:.75rem}
+.azulejo{height:32px;flex:none}
+.chamada{padding:20px var(--gutter) calc(22px + env(safe-area-inset-bottom))}
+.chamada .logo{width:132px;margin-bottom:14px}
+h1{font-size:clamp(1.8rem,1.15rem + 3.1vw,3.5rem)}
+.chamada p{text-wrap:balance;margin:10px 0 18px;color:#dcebdf}
+
+/* A casa */
+.casa{max-width:1120px;margin:auto;padding:56px var(--gutter) 24px;display:grid;gap:56px}
+.ambiente{display:grid;grid-template-columns:1fr;gap:10px}
+.ambiente div{margin-bottom:8px}
+.ambiente p{margin-top:8px;max-width:34rem}
+.ambiente img{border-radius:6px}
+.a43{aspect-ratio:4/3}.a169{aspect-ratio:9/5}
+
+/* Mensagem */
+.consulta{background:var(--salvia);margin-top:40px}
+.consulta>div{max-width:1120px;margin:auto;padding:52px var(--gutter)}
+.consulta p{margin-top:8px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin-top:22px}
+label{display:grid;gap:5px;font-weight:700;font-size:.9375rem;min-width:0}
+.largo{grid-column:1/-1}
+input{width:100%;min-width:0;height:52px;padding:0 12px;border:1.5px solid #7d9a86;border-radius:8px;background:#fff;color:var(--texto);font:400 1rem "Albert Sans",system-ui,sans-serif;-webkit-appearance:none;appearance:none}
+.balao{position:relative;padding:12px 14px;border-radius:12px 12px 2px 12px;background:#d9fdd3;color:#10271d;font-size:1rem}
+.erro{color:#9b2c12;font-weight:700;font-size:.9375rem}
+.erro:empty{display:none}
+
+footer{background:var(--mata);color:#dcebdf;padding:40px var(--gutter) 116px;text-align:center}
+footer img{width:170px;margin:0 auto 14px}
+footer p+p{margin-top:8px}
+footer a{display:inline-block;padding:6px 0}
+
+/* Botão fixo no celular */
+.fixo{position:fixed;inset:auto 0 0;z-index:5;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px 0 #cfdccb;transform:translateY(110%);visibility:hidden;transition:transform .22s,visibility .22s}
+.fixo.visivel{transform:none;visibility:visible}
+
+@media (min-width:600px){
+  :root{--gutter:32px}
+  .ambiente{grid-template-columns:1fr 1fr}
+  .ambiente div{grid-column:1/-1}
+  .ambiente img{height:100%}
+  .chamada .zap{display:inline-flex}
+}
+@media (min-width:900px){
+  .topo{display:grid;grid-template-columns:minmax(0,1.1fr) 32px minmax(420px,.9fr);min-height:min(100svh,860px)}
+  .azulejo{height:100%}
+  .chamada{align-self:center;padding:48px clamp(36px,5vw,80px)}
+  .chamada .logo{width:200px;margin-bottom:32px}
+  .chamada p{font-size:1.1875rem;margin:18px 0 30px}
+  .foto>img{object-position:35% 70%}
+  .casa{padding-top:96px;gap:72px}
+  .ambiente{grid-template-columns:.8fr 1fr 1fr;gap:20px;align-items:stretch}
+  .ambiente div{grid-column:auto;align-self:center;padding-right:16px;margin:0}
+  .consulta{margin-top:72px}
+  .consulta>div{display:grid;grid-template-columns:.8fr 1fr;gap:64px;padding-block:88px}
+  form{margin:0}
+  .fixo{display:none}
+  footer{padding-bottom:48px}
+}
+/* Telas baixas, como o navegador interno do Instagram */
+@media (max-height:720px) and (max-width:899px){
+  .foto{min-height:120px}
+  .chamada{padding-top:14px}
+  .chamada .logo{width:96px;margin-bottom:8px}
+  .chamada p{margin:8px 0 14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.5 15.07L2 22l5.06-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3 .9.92-2.93-.2-.3a8.13 8.13 0 1 1 6.71 3.64Zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.22-.08-.39-.12-.55.13-.16.24-.63.8-.77.96-.14.16-.28.18-.53.06a6.66 6.66 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.75-1.8c-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73 1.57.68 2.18.73 2.96.62.48-.07 1.45-.6 1.66-1.17.2-.57.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <defs><pattern id="tile" width="64" height="64" patternUnits="userSpaceOnUse">
+    <rect width="64" height="64" fill="#f7f4ec"/>
+    <rect width="32" height="32" fill="#7f94ab"/><path d="M0 0 32 32M32 0 0 32M16 0V32M0 16H32" stroke="#f7f4ec" stroke-width="1.6"/>
+    <rect x="32" width="32" height="32" fill="#b4552d"/><path d="M48 6 56 16 48 26 40 16Z" fill="#f7f4ec"/>
+    <rect y="32" width="32" height="32" fill="#e0a13a"/><path d="M16 38 24 48 16 58 8 48Z" fill="#f7f4ec"/>
+    <rect x="32" y="32" width="32" height="32" fill="#7f94ab"/><path d="M32 32 64 64M64 32 32 64M48 32V64M32 48H64" stroke="#f7f4ec" stroke-width="1.6"/>
+  </pattern></defs>
+</svg>
+
+<main>
+<header class="topo">
+  <figure class="foto">
+    <img src="assets/igreja.webp" width="1279" height="1279" fetchpriority="high" alt="Igreja branca de portas verdes entre coqueiros, na areia da Praia dos Carneiros">
+    <figcaption>Igreja de São Benedito, Praia dos Carneiros</figcaption>
+  </figure>
+  <svg class="azulejo" width="100%" aria-hidden="true"><rect width="100%" height="100%" fill="url(#tile)"/></svg>
+  <div class="chamada">
+    <img class="logo" src="assets/logo-branca.webp" width="540" height="405" alt="Mar de Carneiros, casa de praia">
+    <h1>Uma casa com piscina para reunir a família em Carneiros</h1>
+    <p>5 quartos com <span style="white-space:nowrap">ar-condicionado</span>, sendo 2 suítes.</p>
+    <a class="zap" data-zap href="https://wa.me/5581998074958?text=Ol%C3%A1!%20Vi%20o%20site%20da%20casa%20Mar%20de%20Carneiros%20e%20quero%20saber%20datas%20e%20valores." id="principal"><svg aria-hidden="true"><use href="#zap"/></svg>Consultar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="casa" aria-label="A casa">
+  <article class="ambiente">
+    <div><h2>Piscina, gramado e área gourmet</h2><p>Espaço para juntar família e amigos do lado de fora. A garagem recebe 2 veículos.</p></div>
+    <img class="a43" loading="lazy" src="assets/gourmet.webp" width="660" height="560" alt="Área gourmet coberta com telhas, ao lado do gramado com caminho de pedras">
+    <img class="a169" loading="lazy" src="assets/piscina.webp" width="480" height="266" alt="Piscina da casa vista de cima">
+  </article>
+  <article class="ambiente">
+    <div><h2>5 quartos, todos com ar</h2><p>São 2 suítes e mais 2 banheiros sociais, com camas de casal e de solteiro.</p></div>
+    <img class="a43" loading="lazy" src="assets/quarto.webp" width="394" height="540" alt="Quarto com cama de casal e estante">
+    <img class="a43" loading="lazy" src="assets/solteiro.webp" width="410" height="300" alt="Quarto com duas camas de solteiro">
+  </article>
+  <article class="ambiente">
+    <div><h2>Sala e cozinha prontas para usar</h2><p>Jantar e TV no mesmo ambiente. Na cozinha: 2 geladeiras, fogão, micro-ondas, gela-água e utensílios. Tem também área de serviço.</p></div>
+    <img class="a43" loading="lazy" src="assets/sala.webp" width="660" height="386" alt="Mesa de jantar posta e sofá ao fundo">
+    <img class="a43" loading="lazy" src="assets/cozinha.webp" width="516" height="446" alt="Cozinha com fogão de cinco bocas e azulejos coloridos">
+  </article>
+</section>
+
+<section class="consulta" id="consulta">
+  <div>
+    <div><h2>Qual é a sua data?</h2><p>Preencha o que já souber. A mensagem vai pronta para o WhatsApp.</p></div>
+    <form novalidate>
+      <label>Chegada<input type="date" name="chegada"></label>
+      <label>Saída<input type="date" name="saida"></label>
+      <label class="largo">Pessoas<input type="number" name="pessoas" min="1" max="99" inputmode="numeric" placeholder="Quantas vão?"></label>
+      <p class="erro largo" role="alert"></p>
+      <p class="balao largo" id="previa">Olá! Vi o site da casa Mar de Carneiros e quero saber datas e valores.</p>
+      <button class="zap largo" type="submit"><svg aria-hidden="true"><use href="#zap"/></svg>Enviar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/logo-branca.webp" width="540" height="405" loading="lazy" alt="">
+  <p>Colecionando memórias à beira-mar.</p>
+  <p><a data-zap href="https://wa.me/5581998074958">(81) 99807-4958</a><br><a href="https://www.instagram.com/mardecarneiros">@mardecarneiros no Instagram</a></p>
+  <p>Em breve: Ap. Max Carneiros</p>
+</footer>
+
+<div class="fixo"><a class="zap" data-zap href="https://wa.me/5581998074958?text=Ol%C3%A1!%20Vi%20o%20site%20da%20casa%20Mar%20de%20Carneiros%20e%20quero%20saber%20datas%20e%20valores."><svg aria-hidden="true"><use href="#zap"/></svg>Consultar no WhatsApp</a></div>
+
+<script>
+const NUMERO = "5581998074958"; // WhatsApp com DDI e DDD (os links do HTML são atualizados a partir daqui)
+const form = document.querySelector("form"), previa = document.getElementById("previa"), erro = form.querySelector(".erro");
+const {chegada, saida, pessoas} = form.elements;
+const br = d => d.split("-").reverse().join("/");
+const hoje = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+chegada.min = saida.min = hoje;
+
+function mensagem() {
+  const c = chegada.value, s = saida.value, n = parseInt(pessoas.value, 10);
+  if (!c && !s && !(n > 0)) return "Olá! Vi o site da casa Mar de Carneiros e quero saber datas e valores.";
+  let t = "Olá! Vi o site e quero saber o valor da casa Mar de Carneiros";
+  if (c && s) t += ` de ${br(c)} a ${br(s)}`;
+  else if (c) t += ` a partir de ${br(c)}`;
+  else if (s) t += ` até ${br(s)}`;
+  if (n > 0) t += ` para ${n} ${n === 1 ? "pessoa" : "pessoas"}`;
+  return t + ".";
+}
+const link = () => `https://wa.me/${NUMERO}?text=${encodeURIComponent(mensagem())}`;
+const problema = () => chegada.value && chegada.value < hoje ? "A chegada precisa ser de hoje em diante."
+  : chegada.value && saida.value && saida.value <= chegada.value ? "A saída precisa ser depois da chegada." : "";
+function atualizar() {
+  previa.textContent = mensagem();
+  document.querySelectorAll("[data-zap]").forEach(a => a.href = link());
+  erro.textContent = "";
+}
+form.addEventListener("input", atualizar);
+chegada.addEventListener("change", () => { saida.min = chegada.value || hoje; });
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  erro.textContent = problema();
+  if (!erro.textContent) location.href = link();
+});
+atualizar();
+
+// O botão fixo aparece quando nenhum outro botão do WhatsApp está na tela
+const fixo = document.querySelector(".fixo"), vistos = new Set();
+const olho = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target));
+  fixo.classList.toggle("visivel", !vistos.size);
+});
+olho.observe(document.getElementById("principal"));
+olho.observe(form);
+</script>
+</body>
+</html>
