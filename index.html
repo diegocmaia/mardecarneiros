@@ -20,11 +20,14 @@
 <link rel="preload" href="assets/sacramento.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Sacramento;src:url(assets/sacramento.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(assets/albert-sans.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Albert Sans";src:url(assets/albert-sans-bold.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--papel:#fbf9ec;--mata:#005c3f}
 *{box-sizing:border-box;margin:0}
-body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:var(--papel);color:var(--mata);text-align:center;-webkit-text-size-adjust:100%}
-main{flex:none;display:flex;flex-direction:column;align-items:center;padding:clamp(28px,7svh,72px) 24px clamp(20px,4svh,40px)}
+body{background:var(--papel);color:var(--mata);text-align:center;-webkit-text-size-adjust:100%}
+/* A primeira tela deixa aparecer o começo da casa, para convidar a rolar */
+.abertura{display:flex;flex-direction:column;min-height:calc(100vh - 76px);min-height:calc(100svh - 76px)}
+.marca{flex:none;display:flex;flex-direction:column;align-items:center;padding:clamp(28px,7svh,72px) 24px clamp(20px,4svh,40px)}
 h1{line-height:0}
 h1 img{width:clamp(190px,31svh,300px);height:auto}
 .frase{margin:clamp(10px,2.4svh,24px) 0 clamp(18px,3.6svh,36px);font:400 clamp(2rem,1.7rem + 1.3vw,2.75rem)/1.1 Sacramento,cursive}
@@ -36,25 +39,50 @@ h1 img{width:clamp(190px,31svh,300px);height:auto}
 .zap svg{width:26px;height:26px;flex:none}
 :focus-visible{outline:3px solid #e0a13a;outline-offset:4px}
 /* O mar, com a borda em onda como no logo */
-.mar{position:relative;flex:1 0 180px;overflow:hidden}
+.mar{position:relative;flex:1 0 130px;overflow:hidden}
 .mar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 @media (min-width:900px){.mar img{object-position:50% 24%}}
 .onda{position:absolute;top:-1px;left:0;width:200%;min-width:1600px;height:clamp(34px,6svh,60px);animation:mare 16s linear infinite}
+.onda.areia{top:auto;bottom:-1px;transform:scaleY(-1);animation:none}
 .onda.espuma{animation-duration:24s;animation-direction:reverse;height:clamp(46px,8svh,80px);opacity:.45}
 @keyframes mare{to{transform:translateX(-50%)}}
+/* A casa */
+.casa{max-width:1120px;margin:auto;padding:6px 24px clamp(48px,9svh,88px)}
+h2,figcaption{font-family:Sacramento,cursive;font-weight:400;line-height:1.1}
+h2{font-size:clamp(2.5rem,2.2rem + 1.4vw,3.25rem)}
+.fotos{display:grid;gap:30px;margin:clamp(20px,4svh,40px) 0 34px}
+.fotos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+figcaption{margin-top:12px;font-size:2rem}
+.mais{max-width:30rem;margin:0 auto 30px;font:400 1.0625rem/1.6 "Albert Sans",system-ui,sans-serif;text-wrap:balance}
+@media (min-width:700px){.fotos{grid-template-columns:repeat(3,1fr);gap:24px}figcaption{font-size:clamp(1.6rem,2.6vw,2rem)}}
 @media (prefers-reduced-motion:reduce){.onda{animation:none}.zap{transition:none}}
 </style>
 </head>
 <body>
 <main>
+<header class="abertura">
+<div class="marca">
   <h1><img src="assets/logo.webp" width="540" height="405" alt="Mar de Carneiros, casa de praia"></h1>
   <p class="frase">colecionando memórias <span>à beira-mar</span></p>
   <a class="zap" href="https://wa.me/5581998074958?text=Ol%C3%A1!%20Vi%20o%20site%20da%20casa%20Mar%20de%20Carneiros%20e%20quero%20saber%20datas%20e%20valores."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.5 15.07L2 22l5.06-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3 .9.92-2.93-.2-.3a8.13 8.13 0 1 1 6.71 3.64Zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.22-.08-.39-.12-.55.13-.16.24-.63.8-.77.96-.14.16-.28.18-.53.06a6.66 6.66 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.75-1.8c-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73 1.57.68 2.18.73 2.96.62.48-.07 1.45-.6 1.66-1.17.2-.57.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>Consultar no WhatsApp</a>
-</main>
+</div>
 <div class="mar">
   <img src="assets/mar.webp" width="1279" height="1279" alt="Vista aérea do mar e dos recifes da Praia dos Carneiros">
   <svg class="onda espuma" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf9ec" d="M0 0V34Q100 62 200 34T400 34T600 34T800 34T1000 34T1200 34T1400 34T1600 34V0Z"/></svg>
   <svg class="onda" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf9ec" d="M0 0V30Q200 66 400 30T800 30T1200 30T1600 30V0Z"/></svg>
+  <svg class="onda areia" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf9ec" d="M0 0V30Q200 66 400 30T800 30T1200 30T1600 30V0Z"/></svg>
 </div>
+</header>
+<section class="casa">
+  <h2>conheça a casa</h2>
+  <div class="fotos">
+    <figure><img src="assets/piscina.webp" width="480" height="266" loading="lazy" alt="Piscina da casa vista de cima"><figcaption>piscina</figcaption></figure>
+    <figure><img src="assets/quarto.webp" width="394" height="540" loading="lazy" alt="Quarto com cama de casal e estante"><figcaption>5 quartos com ar, 2 suítes</figcaption></figure>
+    <figure><img src="assets/gourmet.webp" width="660" height="560" loading="lazy" alt="Área gourmet coberta, ao lado do gramado"><figcaption>área gourmet</figcaption></figure>
+  </div>
+  <p class="mais">E ainda: sala de jantar e TV, cozinha equipada, 2 banheiros sociais e garagem para 2 veículos.</p>
+  <a class="zap" href="https://wa.me/5581998074958?text=Ol%C3%A1!%20Vi%20o%20site%20da%20casa%20Mar%20de%20Carneiros%20e%20quero%20saber%20datas%20e%20valores."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.5 15.07L2 22l5.06-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3 .9.92-2.93-.2-.3a8.13 8.13 0 1 1 6.71 3.64Zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.22-.08-.39-.12-.55.13-.16.24-.63.8-.77.96-.14.16-.28.18-.53.06a6.66 6.66 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.75-1.8c-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73 1.57.68 2.18.73 2.96.62.48-.07 1.45-.6 1.66-1.17.2-.57.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>Consultar no WhatsApp</a>
+</section>
+</main>
 </body>
 </html>
